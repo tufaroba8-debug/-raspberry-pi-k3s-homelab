@@ -1,0 +1,14 @@
+# Local configuration, credentials, and private exports
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.kubeconfig
+kubeconfig
+kubeconfig.*
+secrets/
+private/
+backups/
+exports/
+.DS_Store
